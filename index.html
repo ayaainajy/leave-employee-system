@@ -1,3 +1,4 @@
+
 ﻿<p>
     يتيح نظام إدارة الإجازات للموظفين تقديم طلباتهم إلكترونيًا ومتابعة حالة الإجازة بسهولة
 </p>
@@ -38,3 +39,117 @@
         <p id="confirmation" role="status"></p>
     </form>
 </section>
+
+﻿<body>
+    <p>
+        يتيح هذا النظام للموظفين تقديم طلبات الإجازة
+        وتحديد نوعها و تاريخ بدايتها ونهايتها بسهولة .
+    </p>
+
+    <section>
+        <h2>تقديم طلب إجازة</h2>
+
+        <form id="leaveForm">
+            <label for="employeeName">اسم الموظف</label>
+            <input type="text" id="employeeName"
+                   name="employeeName" required>
+
+            <label for="leaveType">نوع الإجازة</label>
+            <select id="leaveType" name="leaveType" required>
+                <option value="">اختر نوع الإجازة</option>
+                <option value="annual">إجازة سنوية</option>
+                <option value="sick">إجازة مرضية</option>
+                <option value="emergency">إجازة اضطرارية</option>
+            </select>
+
+            <label for="startDate">تاريخ بداية الإجازة</label>
+            <input type="date" id="startDate"
+                   name="startDate" required>
+
+            <label for="endDate">تاريخ نهاية الإجازة</label>
+            <input type="date" id="endDate"
+                   name="endDate" required>
+
+            <button type="submit">إرسال طلب الإجازة</button>
+
+            <p id="confirmation" role="status"></p>
+        </form>
+    </section>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            direction: rtl;
+            background-color: #f3f6fb;
+            color: #263445;
+            margin: 0;
+            padding: 40px 20px;
+        }
+
+        section {
+            max-width: 550px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        h2 {
+            text-align: center;
+            color: #2457a6;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin: 15px 0 8px;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            box-sizing: border-box;
+            padding: 12px;
+            border: 1px solid #ccd5e0;
+            border-radius: 8px;
+            font-size: 15px;
+            background-color: #fff;
+        }
+
+            input:focus, select:focus {
+                outline: none;
+                border-color: #3978d4;
+                box-shadow: 0 0 5px rgba(57, 120, 212, 0.25);
+            }
+
+        button {
+            width: 100%;
+            margin-top: 25px;
+            padding: 14px;
+            background-color: #2457a6;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+            button:hover {
+                background-color: #183f7c;
+            }
+
+        #confirmation {
+            text-align: center;
+            color: #21834a;
+            margin-top: 15px;
+        }
+
+        @media (max-width: 600px) {
+            section {
+                padding: 20px;
+                margin: 15px auto;
+            }
+        }
+    </style>
+</body>
